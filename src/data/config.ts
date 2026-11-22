@@ -36,8 +36,8 @@ export const config = {
       title: "AI AGENTS & AUTOMATION",
       description: "Agents that do real work, not demos",
       details:
-        "I build AI tools that run on their own: an AI employee that handles scheduling and CRM tasks, a Shariah-compliant stock screener that runs on a schedule, and an interview coach that gives feedback in Urdu.",
-      work: ["Personal AI Employee", "PSX Halal Tracker", "SpeakUp Coach"],
+        "I build AI tools that do real work: a multi-agent pipeline that turns grandparents' Urdu stories into illustrated family books (3rd place, NYLP x AI Hackathon 2026), a Shariah-compliant stock screener that runs on a schedule, and an interview coach that gives feedback in Urdu.",
+      work: ["Yaadon ki Baithak", "PSX Halal Tracker", "SpeakUp Coach"],
     },
     {
       title: "TECHNICAL CONTENT WRITER",
@@ -163,11 +163,11 @@ export const config = {
     {
       id: 10,
       title: "Yaadon ki Baithak",
-      category: "AI, Voice & Family Heritage",
+      category: "3rd Place · NYLP x AI Hackathon 2026",
       technologies: "Next.js 16, FastAPI, Gemini, Cloudflare AI, Supabase",
       image: "/images/yaadon-ki-baithak-portfolio.webp",
       description:
-        "A voice-first way to preserve elders’ stories in Urdu and English. I built the story-centered interface and AI agent pipeline around Hudhud, a hoopoe from Urdu folk tales: it listens first, asks at most three gentle clarifying questions, then helps turn the recording into an illustrated, page-turning book with the elder’s real voice. Quote checks and links back to recordings help keep the story grounded in what was actually said.",
+        "Won 3rd place at the NYLP x AI Hackathon 2026 with team Logic Legends. An AI agent that sits with grandparents, listens to their stories in Urdu, and turns them into an illustrated family storybook with their real voice inside. Hudhud, a hoopoe from Urdu folk tales, listens first and asks at most three gentle questions; then four agents (story writer, page setter, art director, illustrator) make the book. Code checks that every quote was really said, and every page links back to the recording it came from.",
       link: "https://github.com/CodeVoyager007/Yaadon-Ki-Baithak",
       demoLink: "https://yaadon-ki-baithak.vercel.app/",
       demoLabel: "LIVE APP",
@@ -180,11 +180,26 @@ export const config = {
       technologies: "Next.js 16, FastAPI, Gemini, Pandas, scikit-learn",
       image: "/images/bill-decoder-portfolio.webp",
       description:
-        "A Women Tech Quest Build with AI prototype built around a modular analysis workspace: upload a dataset or documents, ask questions, extract or classify text, or try a baseline prediction, with results shown alongside charts, tables, or sources. The public repo still contains challenge-day placeholders and a generic custom-mode prompt, so the bill-specific use case and completed event outcome need confirmation before making stronger claims.",
+        "A Women Tech Quest Build with AI prototype built around a modular analysis workspace: upload a dataset or documents, ask questions, extract or classify text, or try a baseline prediction, with results shown alongside charts, tables, or sources.",
       link: "https://github.com/CodeVoyager007/Bill-Decoder",
       featured: true,
     },
+    {
+      id: 12,
+      title: "First Footprints",
+      category: "NASA Space Apps 2026 · 3D Game",
+      technologies: "Next.js, Three.js, TypeScript, Express, Gemini, Supabase",
+      image: "/images/first-footprints-portfolio.webp",
+      description:
+        "A 3D junior astronaut mission trainer that runs in the browser, built with team Trio WildCards for NASA Space Apps Challenge 2026. Train on Earth, fly the Apollo 11 landing, then survive a Mars mission on terrain built from real NASA Gale Crater elevation data. An AI mission controller, NOVA, watches how you play and sends hazards, supplies and NASA facts, with a rule-based fallback so the game always stays playable. I built the game systems, AI, 3D world and integration.",
+      link: "https://github.com/CodeVoyager007/First-Footprint",
+      demoLink: "https://first-footprint-game.vercel.app/",
+      demoLabel: "PLAY GAME",
+      featured: true,
+    },
   ],
+  // Order of projects on the homepage (first 8) and the Work page. Ids not listed go last.
+  projectOrder: [10, 1, 12, 3, 2, 11, 5, 7, 4, 6, 8, 9],
   experiences: [
     {
       position: "Freelance AI Developer & Technical Writer",
@@ -272,6 +287,10 @@ export const config = {
     },
   ],
   certifications: [
+    { title: "NYLP x AI Hackathon 2026: 3rd Position (Yaadon ki Baithak)", icon: "3RD PLACE", issuer: "National Youth Leadership Programme (NYLP)", link: "/certificates/nylp_ai_hackathon_2026_3rd_place.webp", image: "/certificates/nylp_ai_hackathon_2026_3rd_place.webp" },
+    { title: "NASA Space Apps Challenge 2026: Galactic Problem Solver (Certificate of Participation)", icon: "NASA", issuer: "NASA Space Apps Challenge", link: "/certificates/nasa_space_apps_2026.pdf", image: "/certificates/nasa_space_apps_2026.webp" },
+    { title: "Global Summit on Digital Literacy & Leadership 2026 (Certificate of Participation)", icon: "NYLP", issuer: "National Youth Leadership Programme (NYLP)", link: "/certificates/nylp_digital_literacy_summit_2026.webp", image: "/certificates/nylp_digital_literacy_summit_2026.webp" },
+    { title: "NYLP x AI Hackathon 2026: Building AI Products (Certificate of Participation)", icon: "NYLP", issuer: "National Youth Leadership Programme (NYLP)", link: "/certificates/nylp_ai_hackathon_2026_participation.webp", image: "/certificates/nylp_ai_hackathon_2026_participation.webp" },
     { title: "Women Tech Quest 2026: Build with AI (Certificate of Participation)", icon: "WTQ", issuer: "10Pearls - Women Tech Quest", link: "/certificates/wtq-2026-certificate-ayesha-mughal.pdf", image: "/certificates/wtq-2026-certificate-preview.webp" },
     { title: "Alibaba Cloud AI Hackathon Pakistan 2026: SpeakUp Coach (Certificate of Participation)", icon: "AI HACKATHON", issuer: "Alibaba Cloud AI Hackathon Pakistan", link: "https://aihackathon.cognix-pk.com/certificate/Z553-NWSD-ZTMN", image: "/certificates/ai-hackathon-karachi-2026-speakup-coach.webp" },
     { title: "Ramadan Prompting Nights Challenge 2026 (Top 5 / 317)", icon: "TOP 5", issuer: "International AI Challenge", link: "/certificates/ramadan_prompting_nights_challenge_completion_certificate.pdf", image: "" },

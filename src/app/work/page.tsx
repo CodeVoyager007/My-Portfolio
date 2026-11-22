@@ -3,7 +3,7 @@
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
 import Cursor from "@/components/Cursor";
-import { config } from "@/data/config";
+import { orderedProjects } from "@/data/projects";
 import Link from "next/link";
 import Image from "next/image";
 import { MdArrowOutward } from "react-icons/md";
@@ -23,13 +23,7 @@ interface Project {
 }
 
 export default function WorkPage() {
-  const allProjects: Project[] = [
-    ...config.featuredProjects,
-    ...config.secondaryProjects,
-  ].sort((a, b) => {
-    const priority = [1, 3, 2, 10, 11, 5, 7, 4, 6, 8, 9];
-    return priority.indexOf(a.id) - priority.indexOf(b.id);
-  });
+  const allProjects: Project[] = orderedProjects();
 
   return (
     <div className="container-main">
