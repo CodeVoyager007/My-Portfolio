@@ -26,19 +26,18 @@ const WorkImage = (props: Props) => {
             href={props.link}
             target="_blank"
             rel="noopener noreferrer"
-            data-cursor={"disable"}
           >
             {arrow}
             {img}
           </a>
         ) : (
-          <Link className="work-image-in" href={props.link} data-cursor={"disable"}>
+          <Link className="work-image-in" href={props.link}>
             {arrow}
             {img}
           </Link>
         )
       ) : (
-        <div className="work-image-in" data-cursor={"disable"}>
+        <div className="work-image-in">
           {img}
         </div>
       )}

@@ -2,7 +2,6 @@
 
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
 import { config } from "@/data/config";
 import Link from "next/link";
 import Image from "next/image";
@@ -33,7 +32,6 @@ export default function WorkPage() {
 
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 
@@ -94,7 +92,6 @@ export default function WorkPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="work-action-btn"
-                      data-cursor="disable"
                     >
                       {project.link.includes("github.com/") ? "SOURCE" : "VIEW"} <MdArrowOutward />
                     </a>
@@ -104,7 +101,6 @@ export default function WorkPage() {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="work-action-btn"
-                        data-cursor="disable"
                         aria-label={`${project.demoLabel ?? "DEMO"}: ${project.title}`}
                       >
                         {project.demoLabel ?? "DEMO"} <MdArrowOutward />
@@ -119,7 +115,7 @@ export default function WorkPage() {
         </section>
 
         <div className="myworks-footer-cta">
-          <Link href="/" className="return-home-btn" data-cursor="disable">
+          <Link href="/" className="return-home-btn">
             RETURN TO HOME
           </Link>
         </div>

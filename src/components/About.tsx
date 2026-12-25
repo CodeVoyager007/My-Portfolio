@@ -1,87 +1,13 @@
-"use client";
-
-import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import "./styles/About.css";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const About = () => {
-  const sectionRef = useRef<HTMLDivElement>(null);
-  const portraitRef = useRef<HTMLDivElement>(null);
-  const textRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    if (typeof window === "undefined" || !sectionRef.current) return;
-
-    const ctx = gsap.context(() => {
-      if (portraitRef.current) {
-        gsap.fromTo(
-          portraitRef.current,
-          {
-            opacity: 0,
-            x: -60,
-            rotateY: -20,
-            scale: 0.9,
-            filter: "blur(8px)",
-          },
-          {
-            opacity: 1,
-            x: 0,
-            rotateY: -10,
-            scale: 1,
-            filter: "blur(0px)",
-            duration: 1.2,
-            ease: "power3.out",
-            scrollTrigger: {
-              trigger: sectionRef.current,
-              start: "top 75%",
-              end: "bottom 30%",
-              toggleActions: "play none none reverse",
-            },
-          }
-        );
-      }
-
-      if (textRef.current) {
-        gsap.fromTo(
-          textRef.current,
-          {
-            opacity: 0,
-            x: 60,
-            filter: "blur(8px)",
-          },
-          {
-            opacity: 1,
-            x: 0,
-            filter: "blur(0px)",
-            duration: 1.2,
-            ease: "power3.out",
-            delay: 0.15,
-            scrollTrigger: {
-              trigger: sectionRef.current,
-              start: "top 75%",
-              end: "bottom 30%",
-              toggleActions: "play none none reverse",
-            },
-          }
-        );
-      }
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <section className="about-section" id="about" ref={sectionRef}>
+    <section className="about-section" id="about">
       <div className="about-container">
 
-        <div className="about-left-slot" ref={portraitRef}>
+        <div className="about-left-slot">
           <div className="portrait-3d-scene">
-            <div className="portrait-glow-outer" aria-hidden="true" />
-            <div className="portrait-glow-ring" aria-hidden="true" />
             
             <div className="portrait-3d-card">
               <Image
@@ -96,7 +22,7 @@ const About = () => {
           </div>
         </div>
 
-        <div className="about-right-content" ref={textRef}>
+        <div className="about-right-content">
           <div className="about-header">
             <h2 className="title">
               W<span className="hat-h2">HO</span>

@@ -1,5 +1,3 @@
-"use client";
-
 import "./styles/TechStack.css";
 
 interface TechItem {
@@ -65,7 +63,6 @@ const TechStack = () => {
                   rel="noopener noreferrer"
                   className="techstack-item"
                   title={tech.name}
-                  data-cursor="disable"
                 >
                   <img src={tech.icon} alt={tech.name} loading="lazy" decoding="async" />
                   <span>{tech.name}</span>

@@ -33,36 +33,6 @@
   transform-style: preserve-3d;
 }
 
-.portrait-glow-outer {
-  position: absolute;
-  width: 360px;
-  height: 360px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle at center,
-    rgba(255, 139, 139, 0.35) 0%,
-    rgba(207, 89, 89, 0.25) 45%,
-    rgba(158, 16, 16, 0.1) 75%,
-    transparent 100%
-  );
-  filter: blur(40px);
-  z-index: 1;
-  pointer-events: none;
-  animation: glowPulse 4s ease-in-out infinite alternate;
-}
-
-.portrait-glow-ring {
-  position: absolute;
-  width: 320px;
-  height: 320px;
-  border-radius: 50%;
-  border: 1px dashed rgba(255, 139, 139, 0.3);
-  box-shadow: 0 0 35px rgba(207, 89, 89, 0.25);
-  z-index: 2;
-  pointer-events: none;
-  animation: ringRotate 20s linear infinite;
-}
-
 .portrait-3d-card {
   position: relative;
   z-index: 3;
@@ -74,12 +44,12 @@
   transform-style: preserve-3d;
   transform: perspective(1200px) rotateY(-10deg) rotateX(6deg) translateZ(25px);
   transition: transform 0.5s cubic-bezier(0.165, 0.84, 0.44, 1), filter 0.5s ease;
-  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 30px rgba(158, 16, 16, 0.4));
+  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.85));
 }
 
 .portrait-3d-card:hover {
   transform: perspective(1200px) rotateY(0deg) rotateX(0deg) translateZ(45px) scale(1.04);
-  filter: drop-shadow(0 30px 45px rgba(0, 0, 0, 0.95)) drop-shadow(0 0 50px rgba(207, 89, 89, 0.65));
+  filter: drop-shadow(0 30px 45px rgba(0, 0, 0, 0.95));
 }
 
 .portrait-3d-img {
@@ -90,26 +60,6 @@
   border: none !important;
   border-radius: 20px;
   user-select: none;
-}
-
-@keyframes glowPulse {
-  0% {
-    transform: scale(0.95);
-    opacity: 0.55;
-  }
-  100% {
-    transform: scale(1.08);
-    opacity: 0.85;
-  }
-}
-
-@keyframes ringRotate {
-  0% {
-    transform: rotate(0deg);
-  }
-  100% {
-    transform: rotate(360deg);
-  }
 }
 
 .about-right-content {
@@ -124,7 +74,7 @@
 }
 
 .about-header .title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: calc(3vw + 20px);
   line-height: calc(3vw + 16px);
   font-weight: 600;
@@ -153,7 +103,7 @@
 }
 
 .about-lead-para {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 17px;
   line-height: 1.75;
   color: rgba(255, 255, 255, 0.92);
@@ -162,10 +112,10 @@
 }
 
 .about-secondary-para {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 15px;
   line-height: 1.75;
-  color: rgba(200, 195, 205, 0.78);
+  color: #aaaaaa;
   margin: 0;
 }
 
@@ -177,16 +127,6 @@
 
   .portrait-3d-scene {
     width: 290px;
-  }
-
-  .portrait-glow-outer {
-    width: 300px;
-    height: 300px;
-  }
-
-  .portrait-glow-ring {
-    width: 270px;
-    height: 270px;
   }
 
   .portrait-3d-card {

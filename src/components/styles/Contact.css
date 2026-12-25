@@ -153,7 +153,7 @@ a.contact-social {
 }
 
 .contact-eyebrow {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 13px;
   letter-spacing: 4px;
   color: var(--accentColor);
@@ -164,7 +164,7 @@ a.contact-social {
 }
 
 .contact-title-display {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.1;
   font-weight: 800;
@@ -175,7 +175,7 @@ a.contact-social {
 }
 
 .contact-title-accent {
-  background: linear-gradient(135deg, #FF8B8B 0%, #CF5959 50%, #9E1010 100%);
+  background: linear-gradient(135deg, #CF5959 0%, #CF5959 50%, #9E1010 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -183,10 +183,10 @@ a.contact-social {
 }
 
 .contact-subtitle {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   max-width: 600px;
   margin: 0 auto;
 }
@@ -201,7 +201,7 @@ a.contact-social {
 
 .contact-info-card {
   background: rgba(15, 11, 18, 0.85);
-  border: 1px solid rgba(255, 139, 139, 0.25);
+  border: 1px solid rgba(207, 89, 89, 0.25);
   border-radius: 12px;
   padding: 40px;
   display: flex;
@@ -213,11 +213,11 @@ a.contact-social {
 }
 
 .contact-info-card:hover {
-  border-color: rgba(255, 139, 139, 0.45);
+  border-color: rgba(207, 89, 89, 0.45);
 }
 
 .contact-card-heading {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 22px;
   font-weight: 800;
   color: #ffffff;
@@ -234,7 +234,7 @@ a.contact-social {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   color: rgba(255, 255, 255, 0.55);
   text-transform: uppercase;
@@ -249,7 +249,7 @@ a.contact-social {
 
 .contact-channel-value {
   color: #ffffff;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 18px;
   font-weight: 700;
   text-decoration: none;
@@ -270,11 +270,11 @@ a.contact-social {
   gap: 9px;
   min-height: 44px;
   padding: 0 16px;
-  border: 1px solid rgba(255, 139, 139, 0.4);
+  border: 1px solid rgba(207, 89, 89, 0.4);
   border-radius: 6px;
   background: rgba(158, 16, 16, 0.18);
   color: #fff;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -284,7 +284,7 @@ a.contact-social {
 
 .contact-resume-link:hover,
 .contact-resume-link:focus-visible {
-  border-color: #ff8b8b;
+  border-color: #CF5959;
   background: var(--accentColor);
   color: #fff;
   transform: translateY(-1px);
@@ -297,7 +297,7 @@ a.contact-social {
 .contact-textarea:focus-visible,
 .contact-submit-btn:focus-visible,
 .contact-form-error a:focus-visible {
-  outline: 2px solid #ff8b8b;
+  outline: 2px solid #CF5959;
   outline-offset: 3px;
 }
 
@@ -307,7 +307,7 @@ a.contact-social {
 }
 
 .contact-socials-heading {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: rgba(255, 255, 255, 0.5);
   text-transform: uppercase;
@@ -345,7 +345,7 @@ a.contact-social {
 
 .contact-form-card {
   background: rgba(15, 11, 18, 0.85);
-  border: 1px solid rgba(255, 139, 139, 0.25);
+  border: 1px solid rgba(207, 89, 89, 0.25);
   border-radius: 12px;
   padding: 40px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
@@ -353,7 +353,7 @@ a.contact-social {
 }
 
 .contact-form-card:hover {
-  border-color: rgba(255, 139, 139, 0.45);
+  border-color: rgba(207, 89, 89, 0.45);
 }
 
 .contact-form {
@@ -369,7 +369,7 @@ a.contact-social {
 }
 
 .contact-label {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: rgba(255, 255, 255, 0.6);
   text-transform: uppercase;
@@ -385,7 +385,7 @@ a.contact-social {
   border-radius: 6px;
   padding: 14px 18px;
   color: #ffffff;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 15px;
   box-sizing: border-box;
   transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
@@ -406,7 +406,7 @@ a.contact-social {
   padding: 16px 32px;
   background: var(--accentColor);
   color: #ffffff;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-weight: 700;
   font-size: 13px;
   letter-spacing: 1.5px;
@@ -419,7 +419,7 @@ a.contact-social {
 }
 
 .contact-submit-btn:hover {
-  background: #e64a4a;
+  background: #9E1010;
   transform: translateY(-2px);
   box-shadow: 0 10px 30px rgba(207, 89, 89, 0.45);
 }
@@ -436,7 +436,7 @@ a.contact-social {
 }
 
 .contact-submitted-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 24px;
   font-weight: 800;
   color: #ffffff;
@@ -444,9 +444,9 @@ a.contact-social {
 }
 
 .contact-submitted-desc {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 15px;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   line-height: 1.6;
   max-width: 440px;
   margin: 0 auto;
@@ -507,7 +507,7 @@ a.contact-social {
   margin: 0;
   font-size: 14px;
   line-height: 1.5;
-  color: #ff8b8b;
+  color: #CF5959;
 }
 
 .contact-form-error a {

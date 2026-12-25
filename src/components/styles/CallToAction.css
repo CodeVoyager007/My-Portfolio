@@ -39,13 +39,13 @@
 }
 
 .cta-btn-hire {
-  background: var(--accentColor);
+  background: var(--deep-red);
   color: #fff;
   border: 1px solid var(--accentColor);
 }
 
 .cta-btn-hire:hover {
-  box-shadow: 0 8px 30px rgba(215, 162, 162, 0.35);
+  background: var(--crimson);
   transform: translateY(-2px);
 }
 

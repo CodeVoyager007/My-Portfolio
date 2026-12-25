@@ -2,7 +2,6 @@
 
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
 import Link from "next/link";
 import { MdArrowOutward, MdTimeline } from "react-icons/md";
 import "@/app/journey/journey.css";
@@ -79,7 +78,6 @@ const milestones = [
 export default function JourneyPage() {
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 

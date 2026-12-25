@@ -3,7 +3,6 @@
 import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
 import { config } from "@/data/config";
 import Link from "next/link";
 import { MdArrowOutward, MdArticle } from "react-icons/md";
@@ -76,7 +75,6 @@ export default function BlogPage() {
 
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 
@@ -153,7 +151,6 @@ export default function BlogPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="spotlight-action-btn"
-                    data-cursor="disable"
                   >
                     READ ARTICLE <MdArrowOutward />
                   </a>
@@ -218,7 +215,6 @@ export default function BlogPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="work-action-btn"
-                      data-cursor="disable"
                     >
                       READ <MdArrowOutward />
                     </a>
@@ -241,14 +237,13 @@ export default function BlogPage() {
             target="_blank"
             rel="noopener noreferrer"
             className="banner-action-btn"
-            data-cursor="disable"
           >
             VISIT MEDIUM PROFILE <MdArrowOutward />
           </a>
         </div>
 
         <div className="myworks-footer-cta">
-          <Link href="/" className="return-home-btn" data-cursor="disable">
+          <Link href="/" className="return-home-btn">
             RETURN TO HOME
           </Link>
         </div>

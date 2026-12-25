@@ -1,5 +1,3 @@
-"use client";
-
 import "./styles/Landing.css";
 import { config } from "@/data/config";
 import HeroMascot from "./HeroMascot";
@@ -12,10 +10,6 @@ const Landing = () => {
   return (
     <div className="landing-section" id="landingDiv">
 
-      <div className="hero-bg-glow" aria-hidden="true">
-        <div className="character-rim"></div>
-        <div className="character-rim-ring"></div>
-      </div>
 
       <div className="landing-container">
 
@@ -26,7 +20,6 @@ const Landing = () => {
               <span className="hero-name-line">{firstName.toUpperCase()}</span>
               <span className="hero-name-line">{lastName && lastName.toUpperCase()}</span>
             </h1>
-            <span className="hero-glow-orb" aria-hidden="true"></span>
           </div>
         </div>
 

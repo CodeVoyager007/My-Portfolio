@@ -12,7 +12,7 @@
 }
 
 .myworks-eyebrow {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 13px;
   letter-spacing: 4px;
   color: var(--accentColor);
@@ -23,7 +23,7 @@
 }
 
 .myworks-title-display {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.1;
   font-weight: 800;
@@ -34,17 +34,17 @@
 }
 
 .myworks-title-accent {
-  background: linear-gradient(135deg, #FF8B8B 0%, #CF5959 50%, #9E1010 100%);
+  background: linear-gradient(135deg, #CF5959 0%, #CF5959 50%, #9E1010 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   display: inline;
 }
 
 .myworks-subtitle {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   max-width: 680px;
   margin: 0 auto;
 }
@@ -76,8 +76,8 @@
   width: 320px;
   border-radius: 12px;
   overflow: hidden;
-  background: #0f0b12;
-  border: 1.5px solid rgba(255, 139, 139, 0.45);
+  background: #0b080c;
+  border: 1.5px solid rgba(207, 89, 89, 0.45);
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.9), 0 0 30px rgba(158, 16, 16, 0.35);
 }
 
@@ -94,7 +94,7 @@
 }
 
 .preview-cat {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: var(--accentColor);
   text-transform: uppercase;
@@ -104,7 +104,7 @@
 }
 
 .preview-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 16px;
   font-weight: 700;
   color: #ffffff;
@@ -123,7 +123,7 @@
   justify-content: space-between;
   padding: 14px 20px;
   border-bottom: 2px solid rgba(255, 255, 255, 0.2);
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   color: rgba(255, 255, 255, 0.5);
   letter-spacing: 2px;
@@ -158,8 +158,8 @@
 }
 
 .work-row-item:hover {
-  background: rgba(255, 139, 139, 0.035);
-  border-color: rgba(255, 139, 139, 0.4);
+  background: rgba(207, 89, 89, 0.035);
+  border-color: rgba(207, 89, 89, 0.4);
 }
 
 .work-row-main {
@@ -182,9 +182,9 @@
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border: 1px solid rgba(255, 139, 139, 0.28);
+  border: 1px solid rgba(207, 89, 89, 0.28);
   border-radius: 7px;
-  background: #100d12;
+  background: #0b080c;
 }
 
 .project-row-image img {
@@ -200,7 +200,7 @@
 }
 
 .work-row-idx {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 16px;
   color: var(--accentColor);
   font-weight: 700;
@@ -222,7 +222,7 @@
 }
 
 .work-cat-badge {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: var(--accentColor);
   letter-spacing: 1.5px;
@@ -231,7 +231,7 @@
 }
 
 .work-featured-badge {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   background: rgba(158, 16, 16, 0.3);
   border: 1px solid var(--accentColor);
@@ -243,7 +243,7 @@
 }
 
 .work-row-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(22px, 2.2vw, 32px);
   font-weight: 700;
   color: #ffffff;
@@ -252,10 +252,10 @@
 }
 
 .work-row-desc {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 14px;
   line-height: 1.6;
-  color: rgba(200, 195, 205, 0.78);
+  color: #aaaaaa;
   margin: 0;
   max-width: 540px;
 }
@@ -269,13 +269,13 @@
 }
 
 .work-tech-pill {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   padding: 4px 10px;
   border-radius: 20px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.14);
-  color: rgba(230, 225, 235, 0.88);
+  color: #aaaaaa;
 }
 
 .work-row-action {
@@ -292,7 +292,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
   color: var(--accentColor);
@@ -333,7 +333,7 @@
   padding: 14px 32px;
   background: var(--accentColor);
   color: #ffffff;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-weight: 700;
   font-size: 13px;
   letter-spacing: 1.5px;
@@ -421,14 +421,14 @@
 }
 
 .metric-cell:hover {
-  background: rgba(255, 139, 139, 0.05);
-  border-color: rgba(255, 139, 139, 0.3);
+  background: rgba(207, 89, 89, 0.05);
+  border-color: rgba(207, 89, 89, 0.3);
   transform: translateY(-2px);
 }
 
 .metric-value {
   display: block;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 26px;
   font-weight: 800;
   color: var(--accentColor);
@@ -438,7 +438,7 @@
 
 .metric-label {
   display: block;
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   color: rgba(255, 255, 255, 0.55);
   letter-spacing: 1.5px;
@@ -450,7 +450,7 @@
 }
 
 .spotlight-header-tag {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 2px;
   color: var(--accentColor);
@@ -463,7 +463,7 @@
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   background: rgba(15, 11, 18, 0.85);
-  border: 1px solid rgba(255, 139, 139, 0.3);
+  border: 1px solid rgba(207, 89, 89, 0.3);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 30px rgba(158, 16, 16, 0.15);
@@ -504,7 +504,7 @@
   padding: clamp(16px, 3vw, 30px);
   box-sizing: border-box;
   isolation: isolate;
-  background-color: #100d12;
+  background-color: #0b080c;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
@@ -517,7 +517,7 @@
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-    radial-gradient(ellipse at 80% 22%, rgba(255, 139, 139, 0.26), transparent 48%);
+    radial-gradient(ellipse at 80% 22%, rgba(207, 89, 89, 0.26), transparent 48%);
 }
 
 .article-artwork--security {
@@ -540,7 +540,7 @@
 .article-artwork-index,
 .article-artwork-copy > span {
   color: rgba(255, 220, 220, 0.8);
-  font: 600 9px/1.4 "Geist", monospace;
+  font: 600 9px/1.4 var(--font-mono);
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -573,9 +573,9 @@
   right: 13%;
   width: 92px;
   height: 92px;
-  border: 1px solid rgba(255, 139, 139, 0.48);
+  border: 1px solid rgba(207, 89, 89, 0.48);
   border-radius: 50%;
-  box-shadow: 0 0 0 16px rgba(255, 139, 139, 0.045), 0 0 0 32px rgba(255, 139, 139, 0.025);
+  box-shadow: 0 0 0 16px rgba(207, 89, 89, 0.045), 0 0 0 32px rgba(207, 89, 89, 0.025);
 }
 
 .article-artwork--developer-tools .article-artwork-orbit {
@@ -607,9 +607,9 @@
   width: 100%;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  border: 1px solid rgba(255, 139, 139, 0.24);
+  border: 1px solid rgba(207, 89, 89, 0.24);
   border-radius: 6px;
-  background: #100d12;
+  background: #0b080c;
 }
 
 .article-row-visual .article-artwork {
@@ -662,7 +662,7 @@
 }
 
 .spotlight-badge {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   background: var(--accentColor);
   color: #ffffff;
@@ -674,14 +674,14 @@
 }
 
 .spotlight-pub {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: rgba(255, 255, 255, 0.6);
   letter-spacing: 1px;
 }
 
 .spotlight-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(22px, 2vw, 30px);
   font-weight: 800;
   line-height: 1.25;
@@ -690,10 +690,10 @@
 }
 
 .spotlight-snippet {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 14px;
   line-height: 1.6;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   margin: 0 0 24px 0;
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -714,7 +714,7 @@
 .spotlight-stats {
   display: flex;
   gap: 16px;
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   color: rgba(255, 255, 255, 0.6);
 }
@@ -727,7 +727,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
   color: #ffffff;
@@ -741,15 +741,15 @@
 }
 
 .spotlight-action-btn:hover {
-  background: #e64a4a;
+  background: #9E1010;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(207, 89, 89, 0.4);
 }
 
 .blog-medium-banner {
   margin-top: 70px;
-  background: linear-gradient(135deg, rgba(255, 139, 139, 0.08) 0%, rgba(158, 16, 16, 0.15) 100%);
-  border: 1px solid rgba(255, 139, 139, 0.25);
+  background: linear-gradient(135deg, rgba(207, 89, 89, 0.08) 0%, rgba(158, 16, 16, 0.15) 100%);
+  border: 1px solid rgba(207, 89, 89, 0.25);
   border-radius: 12px;
   padding: 40px;
   text-align: center;
@@ -765,7 +765,7 @@
 }
 
 .banner-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 24px;
   font-weight: 800;
   color: #ffffff;
@@ -773,9 +773,9 @@
 }
 
 .banner-desc {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 15px;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   max-width: 580px;
   margin: 0 0 24px 0;
   line-height: 1.6;
@@ -785,7 +785,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 700;
   color: #ffffff;
@@ -798,7 +798,7 @@
 }
 
 .banner-action-btn:hover {
-  background: #e64a4a;
+  background: #9E1010;
   transform: translateY(-2px);
   box-shadow: 0 10px 28px rgba(207, 89, 89, 0.45);
 }
