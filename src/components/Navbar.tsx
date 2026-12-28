@@ -1,6 +1,3 @@
-"use client";
-
-import HoverLinks from "./HoverLinks";
 import Link from "next/link";
 import { config } from "@/data/config";
 import "./styles/Navbar.css";
@@ -9,40 +6,39 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <Link href="/" className="navbar-title" data-cursor="disable">
+        <Link href="/" className="navbar-title">
           AM
         </Link>
         <Link
           href="/contact"
           className="navbar-connect"
-          data-cursor="disable"
         >
           CONTACT
         </Link>
         <ul>
           <li>
             <Link href="/">
-              <HoverLinks text="HOME" />
+              HOME
             </Link>
           </li>
           <li>
             <Link href="/work">
-              <HoverLinks text="WORK" />
+              WORK
             </Link>
           </li>
           <li>
             <Link href="/journey" aria-label="Career and learning journey">
-              <HoverLinks text="JOURNEY" />
+              JOURNEY
             </Link>
           </li>
           <li>
             <Link href="/blog">
-              <HoverLinks text="BLOG" />
+              BLOG
             </Link>
           </li>
           <li>
             <Link href="/certifications">
-              <HoverLinks text="CERTS" />
+              CERTS
             </Link>
           </li>
         </ul>
@@ -50,14 +46,11 @@ const Navbar = () => {
           href={config.contact.resume}
           download="Ayesha-Mughal-Resume.pdf"
           className="navbar-resume"
-          data-cursor="disable"
         >
           RESUME <span aria-hidden="true">↗</span>
         </a>
       </div>
 
-      <div className="landing-circle1"></div>
-      <div className="landing-circle2"></div>
       <div className="nav-fade"></div>
     </>
   );

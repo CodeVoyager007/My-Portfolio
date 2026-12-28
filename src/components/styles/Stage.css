@@ -1,0 +1,33 @@
+/* Painted candlelight. Shown while the 3D loads, and kept when there is no WebGL. */
+.stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 45% at 50% 0%, rgba(207, 89, 89, 0.16), transparent 70%),
+    radial-gradient(40% 60% at 0% 60%, rgba(158, 16, 16, 0.14), transparent 70%),
+    radial-gradient(40% 60% at 100% 60%, rgba(158, 16, 16, 0.14), transparent 70%),
+    var(--bg);
+}
+
+.stage-canvas {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.6s var(--ease);
+}
+
+.stage[data-state="ready"] .stage-canvas {
+  opacity: 1;
+}
+
+/* Keeps page text readable over the room. */
+.stage-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgba(11, 8, 12, 0.45), transparent 22%, transparent 60%, rgba(11, 8, 12, 0.6)),
+    radial-gradient(60% 50% at 50% 42%, rgba(11, 8, 12, 0.35), transparent 100%),
+    rgba(11, 8, 12, 0.3);
+}

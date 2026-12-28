@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import { MdArrowOutward, MdArticle } from "react-icons/md";
@@ -76,7 +76,6 @@ export default function BlogPage() {
 
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 
@@ -84,9 +83,9 @@ export default function BlogPage() {
 
         <header className="myworks-header-editorial">
           <span className="myworks-eyebrow">03 / WRITING & AI EDUCATION</span>
-          <h1 className="myworks-title-display">
+          <InkTitle name="blog" className="myworks-title-display">
             TECHNICAL <span className="myworks-title-accent">DEEP DIVES</span>
-          </h1>
+          </InkTitle>
           <p className="myworks-subtitle">
             Stress-testing AI agents, breaking down LLM watermarks, and evaluating Python frameworks, live synced from Medium. {stats.totalViews} cumulative views as of April 2026.
           </p>
@@ -153,7 +152,6 @@ export default function BlogPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="spotlight-action-btn"
-                    data-cursor="disable"
                   >
                     READ ARTICLE <MdArrowOutward />
                   </a>
@@ -218,7 +216,6 @@ export default function BlogPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="work-action-btn"
-                      data-cursor="disable"
                     >
                       READ <MdArrowOutward />
                     </a>
@@ -241,14 +238,13 @@ export default function BlogPage() {
             target="_blank"
             rel="noopener noreferrer"
             className="banner-action-btn"
-            data-cursor="disable"
           >
             VISIT MEDIUM PROFILE <MdArrowOutward />
           </a>
         </div>
 
         <div className="myworks-footer-cta">
-          <Link href="/" className="return-home-btn" data-cursor="disable">
+          <Link href="/" className="return-home-btn">
             RETURN TO HOME
           </Link>
         </div>

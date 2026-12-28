@@ -3,16 +3,13 @@
 import { useState, useEffect, useRef } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import Image from "next/image";
 import { MdArrowOutward, MdVerified } from "react-icons/md";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { gsap, DURATION } from "@/lib/motion";
 import "@/components/styles/Certifications.css";
-
-gsap.registerPlugin(ScrollTrigger);
 
 interface Cert {
   title: string;
@@ -25,9 +22,6 @@ interface Cert {
 export default function CertificationsPage() {
   const [hoveredCert, setHoveredCert] = useState<Cert | null>(null);
   const previewRef = useRef<HTMLDivElement>(null);
-  const heroRef = useRef<HTMLDivElement>(null);
-  const stripRef = useRef<HTMLDivElement>(null);
-  const listRef = useRef<HTMLElement>(null);
 
   const allCerts: Cert[] = config.certifications;
 
@@ -67,8 +61,7 @@ export default function CertificationsPage() {
         gsap.to(previewRef.current, {
           x,
           y,
-          duration: 0.2,
-          ease: "power2.out",
+          duration: DURATION.fast,
         });
       }
     };
@@ -85,75 +78,8 @@ export default function CertificationsPage() {
     };
   }, [hoveredCert]);
 
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      if (heroRef.current) {
-        gsap.fromTo(
-          heroRef.current,
-          { y: 50, opacity: 0 },
-          {
-            y: 0,
-            opacity: 1,
-            duration: 0.9,
-            ease: "power3.out",
-            scrollTrigger: {
-              trigger: heroRef.current,
-              start: "top 85%",
-              toggleActions: "play none none none",
-            },
-          }
-        );
-      }
-
-      if (stripRef.current) {
-        const cells = stripRef.current.querySelectorAll(".cert-stat-cell");
-        gsap.fromTo(
-          cells,
-          { y: 30, opacity: 0 },
-          {
-            y: 0,
-            opacity: 1,
-            duration: 0.7,
-            ease: "power3.out",
-            stagger: 0.08,
-            scrollTrigger: {
-              trigger: stripRef.current,
-              start: "top 88%",
-              toggleActions: "play none none none",
-            },
-          }
-        );
-      }
-
-      if (listRef.current) {
-        const rows = listRef.current.querySelectorAll(".cert-row-item");
-        rows.forEach((row, i) => {
-          gsap.fromTo(
-            row,
-            { y: 40, opacity: 0 },
-            {
-              y: 0,
-              opacity: 1,
-              duration: 0.7,
-              ease: "power3.out",
-              scrollTrigger: {
-                trigger: row,
-                start: "top 90%",
-                toggleActions: "play none none none",
-              },
-              delay: i * 0.04,
-            }
-          );
-        });
-      }
-    });
-
-    return () => ctx.revert();
-  }, []);
-
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 
@@ -188,17 +114,17 @@ export default function CertificationsPage() {
           <span className="cert-eyebrow">
             04 / CREDENTIALS & CERTIFICATIONS
           </span>
-          <h1 className="cert-title-display">
+          <InkTitle name="certifications" className="cert-title-display">
             VERIFIED{" "}
             <span className="cert-title-accent">CREDENTIALS</span>
-          </h1>
+          </InkTitle>
           <p className="cert-subtitle">
             From Stanford CS106A Code in Place graduation to Google Cloud
             Silver League AI badges and Top 5 international prompting wins.
           </p>
         </header>
 
-        <div className="cert-summary-strip" ref={stripRef}>
+        <div className="cert-summary-strip">
           <div className="cert-stat-cell">
             <span className="cert-stat-value">{allCerts.length}</span>
             <span className="cert-stat-label">TOTAL CREDENTIALS</span>
@@ -221,7 +147,7 @@ export default function CertificationsPage() {
           </div>
         </div>
 
-        <section className="cert-hero-section" ref={heroRef}>
+        <section className="cert-hero-section">
           <span className="cert-hero-tag">CROWN CREDENTIAL</span>
           <div className="cert-hero-card">
             <div className="cert-hero-image-col">
@@ -240,7 +166,7 @@ export default function CertificationsPage() {
                     width: "100%",
                     height: "100%",
                     background:
-                      "linear-gradient(135deg, #0f0b12 0%, #1a1424 100%)",
+                      "linear-gradient(135deg, #0b080c 0%, #0b080c 100%)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -275,7 +201,6 @@ export default function CertificationsPage() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="cert-hero-view-btn"
-                  data-cursor="disable"
                   onClick={() => setHoveredCert(null)}
                 >
                   VIEW CREDENTIAL <MdArrowOutward />
@@ -285,7 +210,7 @@ export default function CertificationsPage() {
           </div>
         </section>
 
-        <section className="cert-list-section" ref={listRef}>
+        <section className="cert-list-section">
           <div className="cert-list-header">
             <span className="cert-col-idx">NO.</span>
             <span className="cert-col-title">CREDENTIAL & CATEGORY</span>
@@ -342,7 +267,6 @@ export default function CertificationsPage() {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="cert-action-btn"
-                      data-cursor="disable"
                       onClick={() => setHoveredCert(null)}
                     >
                       VIEW <MdArrowOutward />
@@ -370,7 +294,6 @@ export default function CertificationsPage() {
           <Link
             href="/"
             className="return-home-btn"
-            data-cursor="disable"
           >
             RETURN TO HOME
           </Link>

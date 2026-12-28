@@ -20,7 +20,7 @@
 }
 
 .career-section h2.title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: calc(3.5vw + 22px);
   line-height: calc(3.5vw + 18px);
   font-weight: 600;
@@ -74,7 +74,7 @@
 }
 
 .career-role h4 {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(20px, 1.8vw, 28px);
   line-height: 1.25;
   letter-spacing: 0.5px;
@@ -84,7 +84,7 @@
 }
 
 .career-role h5 {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-weight: 500;
   letter-spacing: 0.6px;
   font-size: clamp(13px, 1.1vw, 16px);
@@ -94,7 +94,7 @@
 }
 
 .career-info h3 {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(28px, 3.2vw, 44px);
   margin: 0;
   font-weight: 700;
@@ -105,12 +105,12 @@
 
 .career-info-box p {
   width: 48%;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(13px, 1.1vw, 15px);
   font-weight: 300;
   margin: 0;
   line-height: 1.7;
-  color: rgba(220, 215, 225, 0.82);
+  color: #aaaaaa;
   padding-left: 35px;
   box-sizing: border-box;
 }
@@ -128,7 +128,7 @@
     var(--accentColor) 50%,
     transparent 95%
   );
-  max-height: 0%;
+  max-height: 100%;
   z-index: 2;
 }
 
@@ -141,19 +141,6 @@
   width: 10px;
   height: 10px;
   border-radius: 50px;
-  box-shadow: 0px 0px 5px 2px #CF5959, 0px 0px 15px 8px #CF5959,
-    0px 0px 110px 20px #E88080;
-  animation: timeline 0.8s linear infinite forwards;
-}
-
-@keyframes timeline {
-  10%, 20%, 50%, 70%, 90% {
-    box-shadow: 0px 0px 5px 2px #CF5959;
-  }
-  10%, 30%, 0%, 100%, 64%, 80% {
-    box-shadow: 0px 0px 5px 2px #CF5959, 0px 0px 15px 5px #CF5959,
-      0px 0px 110px 20px #E88080;
-  }
 }
 
 @media only screen and (max-width: 1024px) {

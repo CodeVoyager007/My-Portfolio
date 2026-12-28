@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
-import Cursor from "@/components/Cursor";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import { MdEmail, MdLocationOn, MdSend, MdCheckCircle, MdDownload } from "react-icons/md";
@@ -37,7 +37,6 @@ export default function ContactPage() {
 
   return (
     <div className="container-main">
-      <Cursor />
       <Navbar />
       <SocialIcons />
 
@@ -45,9 +44,9 @@ export default function ContactPage() {
 
         <header className="contact-header-editorial">
           <span className="contact-eyebrow">05 / GET IN TOUCH</span>
-          <h1 className="contact-title-display">
+          <InkTitle name="contact" className="contact-title-display">
             INITIATE <span className="contact-title-accent">CONTACT</span>
-          </h1>
+          </InkTitle>
           <p className="contact-subtitle">
             Have a project, technical inquiry, AI collaboration, or writing opportunity?
             Send a direct message below.
@@ -67,7 +66,6 @@ export default function ContactPage() {
                 <a
                   href={`mailto:${config.contact.email}`}
                   className="contact-channel-value"
-                  data-cursor="disable"
                 >
                   {config.contact.email}
                 </a>
@@ -88,7 +86,6 @@ export default function ContactPage() {
                   href={config.contact.resume}
                   download="Ayesha-Mughal-Resume.pdf"
                   className="contact-resume-link"
-                  data-cursor="disable"
                 >
                   <MdDownload aria-hidden="true" />
                   Download my resume
@@ -105,7 +102,6 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="contact-social-icon-btn"
                   title="GitHub"
-                  data-cursor="disable"
                 >
                   <FaGithub />
                 </a>
@@ -115,7 +111,6 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="contact-social-icon-btn"
                   title="LinkedIn"
-                  data-cursor="disable"
                 >
                   <FaLinkedin />
                 </a>
@@ -125,7 +120,6 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="contact-social-icon-btn"
                   title="Medium"
-                  data-cursor="disable"
                 >
                   <FaMedium />
                 </a>
@@ -135,7 +129,6 @@ export default function ContactPage() {
                   rel="noopener noreferrer"
                   className="contact-social-icon-btn"
                   title="Twitter"
-                  data-cursor="disable"
                 >
                   <FaTwitter />
                 </a>
@@ -221,7 +214,6 @@ export default function ContactPage() {
                 <button
                   type="submit"
                   className="contact-submit-btn"
-                  data-cursor="disable"
                   disabled={status === "sending"}
                   aria-live="polite"
                   aria-busy={status === "sending"}
@@ -237,7 +229,6 @@ export default function ContactPage() {
           <Link
             href="/"
             className="return-home-btn"
-            data-cursor="disable"
           >
             RETURN TO HOME
           </Link>

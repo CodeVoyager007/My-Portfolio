@@ -7,7 +7,6 @@
   margin: 0 auto;
   position: relative;
   overflow: clip;
-  background-color: var(--backgroundColor);
 }
 
 .landing-container {
@@ -20,61 +19,6 @@
   box-sizing: border-box;
 }
 
-.hero-bg-glow {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 540px;
-  height: 540px;
-  z-index: 1;
-  pointer-events: none;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.character-rim {
-  position: absolute;
-  width: 460px;
-  height: 460px;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle at center,
-    rgba(207, 89, 89, 0.4) 0%,
-    rgba(158, 16, 16, 0.3) 40%,
-    rgba(83, 2, 2, 0.15) 70%,
-    transparent 85%
-  );
-  box-shadow: 
-    inset 0 0 90px 20px rgba(207, 89, 89, 0.35),
-    0 0 120px 45px rgba(158, 16, 16, 0.45);
-  filter: blur(48px);
-  opacity: 0.85;
-  animation: glowPulse 6s ease-in-out infinite alternate;
-}
-
-.character-rim-ring {
-  position: absolute;
-  width: 340px;
-  height: 340px;
-  border-radius: 50%;
-  background-color: #CF5959;
-  box-shadow: inset 66px 35px 85px 0px rgba(50, 1, 1, 0.65), 0 0 85px 20px rgba(207, 89, 89, 0.55);
-  filter: blur(40px);
-  opacity: 0.7;
-  animation: innerGlowPulse 4s ease-in-out infinite alternate;
-}
-
-@keyframes glowPulse {
-  0% { transform: scale(0.95); opacity: 0.75; }
-  100% { transform: scale(1.08); opacity: 0.95; }
-}
-
-@keyframes innerGlowPulse {
-  0% { transform: scale(0.9); opacity: 0.65; }
-  100% { transform: scale(1.05); opacity: 0.85; }
-}
 
 @media screen and (min-width: 901px) {
   .hero-mascot-wrapper {
@@ -114,7 +58,7 @@
 }
 
 .hero-eyebrow {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(20px, 1.8vw, 26px);
   font-weight: 300;
   color: #CF5959;
@@ -134,13 +78,13 @@
 }
 
 .hero-name-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
   margin: 0;
   padding: 0;
-  font-family: "Geist", sans-serif;
-  font-weight: 800;
   font-size: clamp(34px, 3.8vw, 60px);
   line-height: 1.05;
-  letter-spacing: 1px;
+  letter-spacing: 0.01em;
   color: #ffffff;
   text-transform: uppercase;
   display: flex;
@@ -153,25 +97,6 @@
   white-space: nowrap;
 }
 
-.hero-glow-orb {
-  display: inline-block;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #FF8B8B 30%, #CF5959 70%, #9E1010 100%);
-  box-shadow: 
-    0 0 20px #CF5959,
-    0 0 40px rgba(207, 89, 89, 0.7),
-    inset -3px -3px 8px rgba(0, 0, 0, 0.4);
-  flex-shrink: 0;
-  animation: orbPulse 3s ease-in-out infinite alternate;
-}
-
-@keyframes orbPulse {
-  0% { transform: scale(0.92); box-shadow: 0 0 15px #CF5959, 0 0 30px rgba(207, 89, 89, 0.5); }
-  100% { transform: scale(1.08); box-shadow: 0 0 25px #FF8B8B, 0 0 50px rgba(255, 139, 139, 0.9); }
-}
-
 .hero-roles-stack {
   display: flex;
   flex-direction: column;
@@ -180,13 +105,13 @@
 
 .hero-role-styled {
   margin: 0;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(26px, 3.0vw, 46px);
   font-weight: 800;
   line-height: 1.15;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: rgba(255, 139, 139, 0.35);
+  color: rgba(207, 89, 89, 0.35);
   -webkit-text-stroke: 1.5px #CF5959;
   text-shadow: 0 0 25px rgba(207, 89, 89, 0.55);
   white-space: nowrap;
@@ -194,7 +119,7 @@
 
 .hero-role-primary {
   margin: 0;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(26px, 3.0vw, 46px);
   font-weight: 800;
   line-height: 1.15;
@@ -207,8 +132,8 @@
 .hero-location-line {
   max-width: 32ch;
   margin: 14px 0 0;
-  color: rgba(230, 225, 235, 0.78);
-  font: 400 13px/1.55 "Geist", sans-serif;
+  color: #aaaaaa;
+  font: 400 13px/1.55 var(--font-sans);
   white-space: normal;
 }
 

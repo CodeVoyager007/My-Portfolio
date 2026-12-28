@@ -1,9 +1,20 @@
 import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
+import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { LoadingProvider } from "@/context/LoadingProvider";
+import SmoothScroll from "@/components/SmoothScroll";
+import Stage from "@/components/Stage";
 import { config } from "@/data/config";
 import { SITE_URL } from "@/data/seo";
+
+const sans = Geist({ subsets: ["latin"], variable: "--font-geist" });
+const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
+const display = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+});
 
 export const metadata: Metadata = {
   title: {
@@ -113,7 +124,7 @@ export default async function RootLayout({
   const nonce = (await headers()).get("x-nonce") ?? undefined;
 
   return (
-    <html lang="en">
+    <html lang="en" className={`${sans.variable} ${mono.variable} ${display.variable}`}>
       <head>
         <script
           type="application/ld+json"
@@ -122,7 +133,9 @@ export default async function RootLayout({
         />
       </head>
       <body>
-        <LoadingProvider>{children}</LoadingProvider>
+        <Stage />
+        <SmoothScroll />
+        <div className="main-body">{children}</div>
       </body>
     </html>
   );

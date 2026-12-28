@@ -106,28 +106,6 @@
   opacity: 0.3;
 }
 
-.what-content-in {
-  opacity: 0;
-  animation: whatFlicker 0.5s 1 forwards;
-  animation-delay: 1s;
-}
-
-@keyframes whatFlicker {
-  0%,
-  25%,
-  35%,
-  60% {
-    opacity: 0;
-  }
-
-  30%,
-  50%,
-  40%,
-  100% {
-    opacity: 1;
-  }
-}
-
 .what-content::before,
 .what-corner::before,
 .what-content::after,
@@ -137,15 +115,6 @@
   height: 10px;
   position: absolute;
   border: 4px solid #fff;
-  opacity: 0;
-  animation: whatCorners 0.2s 1 forwards;
-  animation-delay: 0.5s;
-}
-
-@keyframes whatCorners {
-  100% {
-    opacity: 1;
-  }
 }
 
 .what-content::before {
@@ -211,10 +180,8 @@
   transform: translateX(-50%);
   height: 100%;
   transition: 0.5s;
-  max-width: 0%;
   overflow: hidden;
-  opacity: 0.8;
-  animation: whatBorders 1.2s 1 forwards;
+  opacity: 0.2;
 }
 
 .what-border1 svg {
@@ -231,11 +198,8 @@
   left: 0;
   transform: translateY(-50%);
   height: 100%;
-  max-height: 0%;
   overflow: hidden;
-  transition: 0.5s;
-  opacity: 0.8;
-  animation: whatBorders 1.2s 1 forwards;
+  opacity: 0.2;
 }
 
 .what-border2 svg {
@@ -255,20 +219,8 @@
   opacity: 0.5;
   font-size: 12px;
   letter-spacing: 1px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   margin-bottom: 5px;
-}
-
-@keyframes whatBorders {
-  80% {
-    opacity: 0.8;
-  }
-
-  100% {
-    max-height: 100%;
-    max-width: 100%;
-    opacity: 0.2;
-  }
 }
 
 .what-content-flex {

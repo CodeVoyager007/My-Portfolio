@@ -12,7 +12,7 @@
 }
 
 .cert-eyebrow {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 13px;
   letter-spacing: 4px;
   color: var(--accentColor);
@@ -23,29 +23,25 @@
 }
 
 .cert-title-display {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-display);
+  font-weight: 600;
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.1;
-  font-weight: 800;
   color: #ffffff;
   margin: 0 0 16px 0;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.01em;
 }
 
 .cert-title-accent {
-  background: linear-gradient(135deg, #FF8B8B 0%, #CF5959 50%, #9E1010 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  display: inline;
+  color: var(--crimson);
 }
 
 .cert-subtitle {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.65;
-  color: rgba(220, 215, 225, 0.8);
+  color: #aaaaaa;
   max-width: 680px;
   margin: 0 auto;
 }
@@ -67,14 +63,14 @@
 }
 
 .cert-stat-cell:hover {
-  background: rgba(255, 139, 139, 0.05);
-  border-color: rgba(255, 139, 139, 0.3);
+  background: rgba(207, 89, 89, 0.05);
+  border-color: rgba(207, 89, 89, 0.3);
   transform: translateY(-2px);
 }
 
 .cert-stat-value {
   display: block;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 28px;
   font-weight: 800;
   color: var(--accentColor);
@@ -84,7 +80,7 @@
 
 .cert-stat-label {
   display: block;
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   color: rgba(255, 255, 255, 0.55);
   letter-spacing: 1.5px;
@@ -96,7 +92,7 @@
 }
 
 .cert-hero-tag {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 2px;
   color: var(--accentColor);
@@ -110,7 +106,7 @@
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   background: rgba(15, 11, 18, 0.85);
-  border: 1px solid rgba(255, 139, 139, 0.25);
+  border: 1px solid rgba(207, 89, 89, 0.25);
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 25px rgba(158, 16, 16, 0.12);
@@ -125,7 +121,7 @@
 .cert-hero-image-col {
   position: relative;
   overflow: hidden;
-  background: #0a080c;
+  background: #0b080c;
   min-height: 320px;
 }
 
@@ -156,7 +152,7 @@
 }
 
 .cert-hero-icon-badge {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   background: var(--accentColor);
   color: #ffffff;
@@ -168,14 +164,14 @@
 }
 
 .cert-hero-issuer {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   color: rgba(255, 255, 255, 0.6);
   letter-spacing: 1px;
 }
 
 .cert-hero-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(22px, 2.2vw, 32px);
   font-weight: 800;
   line-height: 1.25;
@@ -187,7 +183,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 11px;
   color: rgba(255, 255, 255, 0.6);
   text-transform: uppercase;
@@ -212,7 +208,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
   color: #ffffff;
@@ -226,7 +222,7 @@
 }
 
 .cert-hero-view-btn:hover {
-  background: #e64a4a;
+  background: #9E1010;
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(207, 89, 89, 0.4);
 }
@@ -258,8 +254,8 @@
   width: 300px;
   border-radius: 10px;
   overflow: hidden;
-  background: #0f0b12;
-  border: 1.5px solid rgba(255, 139, 139, 0.4);
+  background: #0b080c;
+  border: 1.5px solid rgba(207, 89, 89, 0.4);
   box-shadow: 0 25px 50px rgba(0, 0, 0, 0.85), 0 0 24px rgba(158, 16, 16, 0.3);
 }
 
@@ -276,7 +272,7 @@
 }
 
 .cert-preview-issuer {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   color: var(--accentColor);
   text-transform: uppercase;
@@ -286,7 +282,7 @@
 }
 
 .cert-preview-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 700;
   color: #ffffff;
@@ -306,7 +302,7 @@
   justify-content: space-between;
   padding: 14px 20px;
   border-bottom: 2px solid rgba(255, 255, 255, 0.2);
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
   color: rgba(255, 255, 255, 0.5);
   letter-spacing: 2px;
@@ -341,8 +337,8 @@
 }
 
 .cert-row-item:hover {
-  background: rgba(255, 139, 139, 0.035);
-  border-color: rgba(255, 139, 139, 0.35);
+  background: rgba(207, 89, 89, 0.035);
+  border-color: rgba(207, 89, 89, 0.35);
 }
 
 .cert-row-main {
@@ -354,7 +350,7 @@
 }
 
 .cert-row-idx {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 15px;
   color: var(--accentColor);
   font-weight: 700;
@@ -378,7 +374,7 @@
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 5px;
-  background: #f7f7f7;
+  background: #ffffff;
 }
 
 .cert-row-thumb img {
@@ -402,7 +398,7 @@
 }
 
 .cert-row-icon-badge {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   color: var(--accentColor);
   letter-spacing: 1.5px;
@@ -411,7 +407,7 @@
 }
 
 .cert-row-verified-pill {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 9px;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.15);
@@ -431,7 +427,7 @@
 }
 
 .cert-row-title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: clamp(17px, 1.8vw, 24px);
   font-weight: 700;
   color: #ffffff;
@@ -447,14 +443,14 @@
 }
 
 .cert-row-issuer-name {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 12px;
-  color: rgba(230, 225, 235, 0.8);
+  color: #aaaaaa;
   letter-spacing: 0.5px;
 }
 
 .cert-row-issuer-type {
-  font-family: "Geist", monospace;
+  font-family: var(--font-mono);
   font-size: 10px;
   color: rgba(255, 255, 255, 0.4);
   text-transform: uppercase;
@@ -472,7 +468,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 700;
   color: var(--accentColor);

@@ -180,7 +180,7 @@ export const config = {
       technologies: "Next.js 16, FastAPI, Gemini, Pandas, scikit-learn",
       image: "/images/bill-decoder-portfolio.webp",
       description:
-        "A Women Tech Quest Build with AI prototype built around a modular analysis workspace: upload a dataset or documents, ask questions, extract or classify text, or try a baseline prediction, with results shown alongside charts, tables, or sources. The public repo still contains challenge-day placeholders and a generic custom-mode prompt, so the bill-specific use case and completed event outcome need confirmation before making stronger claims.",
+        "A Women Tech Quest Build with AI prototype built around a modular analysis workspace: upload a dataset or documents, ask questions, extract or classify text, or try a baseline prediction, with results shown alongside charts, tables, or sources.",
       link: "https://github.com/CodeVoyager007/Bill-Decoder",
       featured: true,
     },

@@ -1,5 +1,3 @@
-"use client";
-
 import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { config } from "@/data/config";
@@ -7,6 +5,7 @@ import Link from "next/link";
 
 const Work = () => {
   const priority = [1, 3, 2, 10, 11, 5, 7, 4];
+  const projectCount = config.featuredProjects.length + config.secondaryProjects.length;
   const projects = [...config.featuredProjects, ...config.secondaryProjects]
     .sort((a, b) => priority.indexOf(a.id) - priority.indexOf(b.id))
     .slice(0, 8);
@@ -39,8 +38,8 @@ const Work = () => {
           <div className="work-box work-box-cta">
             <div className="see-all-works">
               <h3>Want to see more?</h3>
-              <p>Explore all 8 projects and technical breakdowns</p>
-              <Link href="/work" className="see-all-btn" data-cursor="disable">
+              <p>Explore all {projectCount} projects and technical breakdowns</p>
+              <Link href="/work" className="see-all-btn">
                 See All Projects →
               </Link>
             </div>

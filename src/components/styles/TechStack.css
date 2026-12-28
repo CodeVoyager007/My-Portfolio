@@ -20,7 +20,7 @@
 }
 
 .techstack-content h2.title {
-  font-family: "Geist", sans-serif;
+  font-family: var(--font-sans);
   font-size: calc(3.5vw + 20px);
   line-height: 1.15;
   font-weight: 600;
