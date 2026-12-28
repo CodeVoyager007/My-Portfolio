@@ -23,16 +23,17 @@
 }
 
 .journey-heading h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
   margin: 16px 0;
   color: #fff;
   font-size: clamp(48px, 8vw, 86px);
-  font-weight: 800;
   line-height: 0.98;
-  letter-spacing: -0.055em;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
 }
 
-.journey-heading h1 span {
+.journey-title-accent {
   color: var(--accentColor);
 }
 

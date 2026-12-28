@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
+import InkTitle from "@/components/InkTitle";
 import Link from "next/link";
 import { MdArrowOutward, MdTimeline } from "react-icons/md";
 import "@/app/journey/journey.css";
@@ -84,7 +85,7 @@ export default function JourneyPage() {
       <main className="journey-page">
         <header className="journey-heading">
           <span className="journey-eyebrow"><MdTimeline aria-hidden="true" /> Career, learning, and milestones</span>
-          <h1>My <span>journey</span></h1>
+          <InkTitle name="journey">My <span className="journey-title-accent">journey</span></InkTitle>
           <p>A timeline of the projects, opportunities, and lessons that have shaped my work in AI and software engineering.</p>
         </header>
 

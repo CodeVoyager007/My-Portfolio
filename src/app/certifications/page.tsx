@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import Image from "next/image";
@@ -113,10 +114,10 @@ export default function CertificationsPage() {
           <span className="cert-eyebrow">
             04 / CREDENTIALS & CERTIFICATIONS
           </span>
-          <h1 className="cert-title-display">
+          <InkTitle name="certifications" className="cert-title-display">
             VERIFIED{" "}
             <span className="cert-title-accent">CREDENTIALS</span>
-          </h1>
+          </InkTitle>
           <p className="cert-subtitle">
             From Stanford CS106A Code in Place graduation to Google Cloud
             Silver League AI badges and Top 5 international prompting wins.

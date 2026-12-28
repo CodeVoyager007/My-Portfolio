@@ -7,7 +7,7 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --font-sans: var(--font-geist), system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
-  --font-display: var(--font-instrument), Georgia, serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
 
   font-family: var(--font-sans);
   font-optical-sizing: auto;
@@ -60,6 +60,8 @@ a:hover {
 }
 
 .main-body {
+  position: relative;
+  z-index: 1;
   width: 100%;
   overflow-x: clip;
   -webkit-overflow-scrolling: touch;
@@ -76,6 +78,15 @@ video,
 canvas,
 svg {
   max-width: 100%;
+}
+
+.room-enter {
+  animation: room-enter 0.8s var(--ease) both;
+}
+
+/* Opacity only: a transform here would break the fixed navbar. */
+@keyframes room-enter {
+  from { opacity: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

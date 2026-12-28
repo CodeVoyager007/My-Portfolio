@@ -96,6 +96,13 @@
     gap: 8px;
   }
 
+  .navbar-resume {
+    flex-shrink: 0;
+    padding: 7px 9px;
+    font-size: 9px;
+    white-space: nowrap;
+  }
+
   .header ul {
     font-size: 10px;
     column-gap: 9px;

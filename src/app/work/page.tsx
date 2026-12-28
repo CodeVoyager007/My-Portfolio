@@ -2,6 +2,7 @@
 
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import Image from "next/image";
@@ -39,9 +40,9 @@ export default function WorkPage() {
 
         <header className="myworks-header-editorial">
           <span className="myworks-eyebrow">02 / ARCHITECTURE & SYSTEMS</span>
-          <h1 className="myworks-title-display">
+          <InkTitle name="work" className="myworks-title-display">
             SHIPPED <span className="myworks-title-accent">PROJECTS</span>
-          </h1>
+          </InkTitle>
           <p className="myworks-subtitle">
             From hackathon-winning AI speech engines to thermal POS controllers. Every project engineered with code proof.
           </p>

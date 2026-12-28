@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import { MdEmail, MdLocationOn, MdSend, MdCheckCircle, MdDownload } from "react-icons/md";
@@ -43,9 +44,9 @@ export default function ContactPage() {
 
         <header className="contact-header-editorial">
           <span className="contact-eyebrow">05 / GET IN TOUCH</span>
-          <h1 className="contact-title-display">
+          <InkTitle name="contact" className="contact-title-display">
             INITIATE <span className="contact-title-accent">CONTACT</span>
-          </h1>
+          </InkTitle>
           <p className="contact-subtitle">
             Have a project, technical inquiry, AI collaboration, or writing opportunity?
             Send a direct message below.

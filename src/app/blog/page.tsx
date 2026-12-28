@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import SocialIcons from "@/components/SocialIcons";
+import InkTitle from "@/components/InkTitle";
 import { config } from "@/data/config";
 import Link from "next/link";
 import { MdArrowOutward, MdArticle } from "react-icons/md";
@@ -82,9 +83,9 @@ export default function BlogPage() {
 
         <header className="myworks-header-editorial">
           <span className="myworks-eyebrow">03 / WRITING & AI EDUCATION</span>
-          <h1 className="myworks-title-display">
+          <InkTitle name="blog" className="myworks-title-display">
             TECHNICAL <span className="myworks-title-accent">DEEP DIVES</span>
-          </h1>
+          </InkTitle>
           <p className="myworks-subtitle">
             Stress-testing AI agents, breaking down LLM watermarks, and evaluating Python frameworks, live synced from Medium. {stats.totalViews} cumulative views as of April 2026.
           </p>

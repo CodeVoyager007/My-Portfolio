@@ -1,19 +1,19 @@
 import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import LanternIgnite from "@/components/LanternIgnite";
 import SmoothScroll from "@/components/SmoothScroll";
+import Stage from "@/components/Stage";
 import { config } from "@/data/config";
 import { SITE_URL } from "@/data/seo";
 
 const sans = Geist({ subsets: ["latin"], variable: "--font-geist" });
 const mono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
-const display = Instrument_Serif({
+const display = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["500", "600"],
   style: ["normal", "italic"],
-  variable: "--font-instrument",
+  variable: "--font-cormorant",
 });
 
 export const metadata: Metadata = {
@@ -133,7 +133,7 @@ export default async function RootLayout({
         />
       </head>
       <body>
-        <LanternIgnite />
+        <Stage />
         <SmoothScroll />
         <div className="main-body">{children}</div>
       </body>

@@ -4,7 +4,6 @@
   margin-top: 0;
   position: relative;
   z-index: 1;
-  background-color: var(--backgroundColor);
   min-height: 60vh;
   display: flex;
   flex-direction: column;
@@ -164,22 +163,18 @@ a.contact-social {
 }
 
 .contact-title-display {
-  font-family: var(--font-sans);
+  font-family: var(--font-display);
+  font-weight: 600;
   font-size: clamp(40px, 6vw, 76px);
   line-height: 1.1;
-  font-weight: 800;
   color: #ffffff;
   margin: 0 0 16px 0;
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 0.01em;
 }
 
 .contact-title-accent {
-  background: linear-gradient(135deg, #CF5959 0%, #CF5959 50%, #9E1010 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  display: inline;
+  color: var(--crimson);
 }
 
 .contact-subtitle {

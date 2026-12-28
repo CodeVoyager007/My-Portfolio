@@ -1,6 +1,7 @@
 import "./styles/Landing.css";
 import { config } from "@/data/config";
 import HeroMascot from "./HeroMascot";
+import InkTitle from "./InkTitle";
 
 const Landing = () => {
   const nameParts = config.developer.fullName.split(" ");
@@ -16,10 +17,10 @@ const Landing = () => {
         <div className="landing-intro">
           <span className="hero-eyebrow">Hello! I'm</span>
           <div className="hero-name-wrapper">
-            <h1 className="hero-name-heading">
+            <InkTitle name="home" className="hero-name-heading">
               <span className="hero-name-line">{firstName.toUpperCase()}</span>
               <span className="hero-name-line">{lastName && lastName.toUpperCase()}</span>
-            </h1>
+            </InkTitle>
           </div>
         </div>
 
